@@ -1,5 +1,12 @@
+package org.example;
 
-public class Main {
+/**
+ * UC1 Initializes and displays an empty Tic-Tac-Toe board in a proper
+ * grid format. This use case introduces 2D arrays, nested loops,
+ * and formatted console output.
+ */
+
+public class TicTacToe {
 
     static char[][] board = new char[3][3];
 
@@ -25,7 +32,8 @@ public class Main {
     }
 
     /**
-     * Prints the Tic-Tac-Toe board in a readable grid format.
+     * Prints the Tic-Tac-Toe board using horizontal and vertical separators
+     * so that the grid structure is clearly visible.
      */
     static void printBoard() {
         System.out.println("-------------");
